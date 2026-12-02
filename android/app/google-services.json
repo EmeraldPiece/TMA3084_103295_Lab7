@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549410543136",
+    "project_id": "service-management-app-e7e01",
+    "storage_bucket": "service-management-app-e7e01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549410543136:android:ef16ea3c3859fc386b0e45",
+        "android_client_info": {
+          "package_name": "com.example.service_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb3v66D4p7uH5-A25z0tmh4C0H0DyMCpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
